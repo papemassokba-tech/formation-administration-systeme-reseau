@@ -13,3 +13,8 @@ uname -r
 
 echo "================================"
 echo "Fin du programme"
+echo "Informations réseau :"
+hostname -I
+
+echo "Espace disque :"
+df -h /
