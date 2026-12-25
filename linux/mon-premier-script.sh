@@ -18,3 +18,13 @@ hostname -I
 
 echo "Espace disque :"
 df -h /
+echo "===== TEST RESEAU ====="
+
+echo "Adresse IP :"
+hostname -I
+
+echo "Passerelle par défaut :"
+ip route
+
+echo "Interfaces réseau :"
+ip -br link
